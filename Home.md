@@ -29,6 +29,7 @@ Villages are quite underwhelming economically. Not anymore. The following change
 2. More production. Village economy depends on it's productivity. Overall productivity is higher and more dynamic depending on factors such as population workforce.
 3. More goods. Various new goods are added to production lists, increasing the economic role of villages that produce exclusive goods and now some manufactured goods they previously couldn't.
 4. New income streams. Village marketplace and tax office enable new income streams, further increasing their relevance.
+5. Production differential. Vanilla only produces items in integers. This means that if your village is able to produce 1.5 items, it produces 1. Next day, it also produces 1. No more. Now, it produces 1, and the difference is stored. The next day, it produces 2. Again, more value is squeezed out of villages, value they always had but was never explored.
 
 
 #### Village Projects
