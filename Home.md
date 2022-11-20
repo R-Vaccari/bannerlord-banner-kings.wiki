@@ -7,6 +7,37 @@ As the name suggests, decisions are a list of personal decisions you may take. T
 
 ![Decisions](https://imgur.com/0QYSGIR.jpg)
 
+
+## Educations
+A new system governed by a new skill, Scholarship. Everything done with this system will increase your Scholarship.
+
+### Languages
+By default every culture has it's own language associated with it. Languages can be learned from your clan members or notables. Their competence & several other factors affect your learning speed, such as intelligibility of your natural language with the target language.
+
+Languages are most useful for reading Books. They also have secondary uses such as special greetings, making for better deals or increasing the your cultural acceptance in settlements of difference cultures.
+
+Going over language limit slows down your learning process. Scholarship perks can increase the limit.
+
+![Languages](https://imgur.com/2Ra9LzH.jpg)
+
+### Books
+They are sold by book sellers spread out across the map. Use the Acquire Book Decision to buy them. Books come in different types but most of them are associated with a Skill. Finishing the book will give you a Focus point in that Skill, or simply experience if the Focus points are maxed out.
+
+Books are written in Languages. Your reading capacity is dictated by your fluency in the Language. Onwing the Dictionarium Calradium book will help you reading any book, even those in a language you are completely incompetent at.
+
+### Lifestyles
+Lifestyles give you access to specialized perks, 3 to 4 of them. Lifestyles are associated with 2 Skills, always. 
+Lifestyles have 'stages', each perk is a stage. You need to have 100% progress in one stage, as well as meet the minimum Skill criteria (for the 2 Skills the lifestyle is associated with) and acquire the perk by spending a Focus point in order to progress ot the next stage.
+
+Essentially, lifestyles are Focus points & time investments, for specialized perks that are increasingly strong.
+![Imgur](https://imgur.com/aEMcmu5.jpg)
+
+ - Perks acquired in lifestyles are permanent, meaning you can complete different lifestyles while keeping the benefits.
+
+ - Lifestyles also have 2 passive effects - a positive and a negative one. They are directly correlated to the lifestyle's theme.
+
+ - Some lifestyles are culture-specific, like Cataphract, and you cannot assume the lifestyle without being part of the culture.
+
 ## Clans
 
 ### Knights & Knighthood
