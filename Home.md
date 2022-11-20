@@ -1,7 +1,39 @@
 # Banner Kings
 The mod is extensive and not too simple. In this wiki I will try to provide an overview of each major feature. They will be short and intuitive. You don't need to know every detail about everything, and it would take loads of work from me to keep descriptions always precise. So, don't worry about it. More details can be found ingame whe they are necessary.
 
-## Peerage
+
+## Decisions
+As the name suggests, decisions are a list of personal decisions you may take. They range from only impacting your family, such as assuming a different culture, to world-changing decisions, such as **Reforming the Imperium Calradium**. Each decision has it's own set of requirements and repercussions, all explained in their tooltips.
+
+![Decisions](https://imgur.com/0QYSGIR.jpg)
+
+## Clans
+
+### Knights & Knighthood
+Knights are an entire new host of lords in the game. Knights are commoners that are gifted property by lords, and thus serve them militarily, what is known as [Knight-service](https://en.wikipedia.org/wiki/Knight-service). The property may be in the form of a Lordship (village title) or Estate.
+
+As player, you are no longer able to fill parties from companions. Parties must be led by nobles (your family members) or knights. Thus, fielding more parties means either risking your family or making an investment of property, that is gifted to someone else to make use of it.
+
+Knights that own Lordships are financially independent. By granting them a Lordship, the village's income is directed to them rather than to you, and it is enough to provide for their retinues.
+
+In order to field knights, your Peerage must allow granting knighthood. Grant knighthood to a knight candidate by talking to them about their position in the clan.
+
+### Companions
+You are no longer the single person in the world capable of having companions. AI clans will recruit companions and put them in parties to fulfill the functions they are best at. Companions are equipped with equipment presets provided by the mod, meaning they are decently armed and look good - they don't use a T-shirt and a rusted sword.
+
+![Clans](https://imgur.com/tdg96Rx.jpg)
+
+
+### Councils
+Clans with the adequate Peerage are allowed councils. These are made by 5 core positions - Marshal, Steward, Chancellor, Spymaster and Spiritual Guide. Each position requires a different skill set and provides different bonuses, that affect all your settlements. Council members are paid wages based on your total settlement income. Their competence at their job is dicated by their skills matching the required skill set & their intelligence.
+
+Any in your Court can be a council member. Your Court is composed of your clan members, direct vassals (based on title hierarchy) & notables from your settlements.
+
+Council members have privileges, one of them being their wage. Other privileges are things such as restriction on who can fill the role - ie, only preachers can fulfill spiritual guide roles.
+
+Ruling clans (at the top of kingdoms) have special councils known as Royal Councils. Royal Councils will often have special positions, which vary on culture, goverment form, etc. Notably, the 5 core positions have the privilege of being only for nobles. This means that the royal council's main roles will always be fulfilled by important vassals of the realm.
+
+### Peerage
 Peerage is a new concept introduced by the mod. In the game, all noble clans are equal. Peerage is a set of rights/restrictions that dictate what a clan can or cannot do. The ability to cast votes on elections, start elections, receive fiefs, have a council & grant knighthood - these are all dicated by Peerage. By default, you and mercenary clans start with no Peerage.
 
 Full Peerage reflects the clans as they are in vanilla - no restrictions.
