@@ -1,6 +1,17 @@
 # Banner Kings
 The mod is extensive and not too simple. In this wiki I will try to provide an overview of each major feature. They will be short and intuitive. You don't need to know every detail about everything, and it would take loads of work from me to keep descriptions always precise. So, don't worry about it. More details can be found ingame whe they are necessary.
 
+## Peerage
+Peerage is a new concept introduced by the mod. In the game, all noble clans are equal. Peerage is a set of rights/restrictions that dictate what a clan can or cannot do. The ability to cast votes on elections, start elections, receive fiefs, have a council & grant knighthood - these are all dicated by Peerage. By default, you and mercenary clans start with no Peerage.
+
+Full Peerage reflects the clans as they are in vanilla - no restrictions.
+Lesser Peerage is better than none - it allows casting votes and having a council. It is awarded to any clan with no Peerage when they join a kingdom.
+
+![Peerage](https://imgur.com/Rhwb0B2.jpg)
+
+Full Peerage may be requested by a Decision. The full Peers of the realm will decide whether or not you should be accepted as one of them.
+
+
 ## Settlements
 
 ### Overall
