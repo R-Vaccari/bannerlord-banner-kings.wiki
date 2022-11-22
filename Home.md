@@ -7,11 +7,44 @@ As the name suggests, decisions are a list of personal decisions you may take. T
 
 ![Decisions](https://imgur.com/0QYSGIR.jpg)
 
+## Feasts
+That is right, you can now organize feasts. Feasts take in local notables as guests as well as at least 3 other clans in the realm. All the clan members will attend the feast.
+Feasts may or may not be positive. Guests have high expectations. They will want to be satisfied in these metrics:
+- Food quantity
+- Food variety
+- Food quality
+- Alcohol
+- Host's presence
+
+Food and drink need to be in the fief's Stash. They will be consumed as the feast progresses. Feasts last 7 days. Failing to provide these will degrade your relations with guests. A good feast will instead increase them, as well as award you some influence.
+
+![Imgur](https://imgur.com/n3acFNE.jpg)
+
+TO BE IMPLEMENTED:
+- AI feasts (organize supplies)
+- Feast events (fights & such)
+- Feast specific dialogues / actions
+
+## Marriage Overhaul
+Marriage in vanilla makes absolutely no sense. Now it does.
+You can no longer start marriages with anyone else other than the family head. Spouse candidates that don't lead their clans will not start courtship stages. Marriages have to make sense. No, the king won't marry the princess to a broke nobody like yourself. No, the empress won't marry some village idiot like yourself, despite how much (you think) she likes you. The developers put in marriages, but didn't make them look like marriages.
+
+![Marriage](https://imgur.com/9ms4pdZ.jpg)
+
+Key points:
+- Marriages only start through family leaders. However, you can talk to spouse candidates, to have an idea if they like you (new dialogues).
+- Spouse scores dictate whether a marriage is acceptable or not. Score depends on the spouse's personal merits and the family standing. A princess has more value than the daughter of a Baron. The head of a family or expected heir have more value than the 2nd or 3rd sons, who are not expected to inherit.
+- Dowry is now calculated on spouse score.
+- Marrying now costs influence. The more important a clan is, the more valuable are their marriages, and the more demand there is for them. Thus, it costs political influence.
+- Marriage contract options. Celebrate with a feast, inver the final clan (and get paid the dowry, instead of paying it).
+- Arranged marriage option lets the player skip courtship phase completely, for a significant increase in Dowry cost.
+
 
 ## Economy
 
 ### Item Modifiers
 Trade goods now have item modifiers. Combined with Production Quality in settlements, this means that settlements will have varying quality to their productions. Item modifiers open up new trade possibilities and adds a new layer to the process - supply and demand are not the only factors to consider anymore, but also quality. Modifiers also open up novel ways to use items - food modifiers in your party will have an impact in morale. Your soldiers don't want to eat poor food. Neither will your Feast guests.
+
 ![Modifiers](https://imgur.com/kWiR9Yy.jpg)
 
 ### Workshops & Town Production
