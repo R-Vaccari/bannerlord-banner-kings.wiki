@@ -129,6 +129,15 @@ Lesser Peerage is better than none - it allows casting votes and having a counci
 
 Full Peerage may be requested by a Decision. The full Peers of the realm will decide whether or not you should be accepted as one of them.
 
+### AI Property
+Clans throughout the continent have figured out they can buy property. Turns out the player is not a lord with exclusive rights of property! AI will now buy Workshops and Caravans during peace.
+
+This gives them new income streams that allow them to field bigger and better armies during war. AI lords are restricted by the same limits as the player. If they try to buy a player Workshop, the player will be notified and may accept it or not.
+
+
+### Finances Reworked / Fixed Armies
+In addition to properties, AI will now save money during peace time. This serves 2 purposes: increasing their coffers, and allowing fiefs to replenish & train recruits. During war, AI will often be at financial loss, as they will field significantly more troops. Furthermore, because fiefs are given time to train their recruits during peace, at the beginning of wars, most lord parties will be filled with decent troops. Therefore, by giving AI logical finances, the mod also fixes the problem of recruits-only AI armies.
+
 
 ## Settlements
 
