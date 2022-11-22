@@ -8,6 +8,28 @@ As the name suggests, decisions are a list of personal decisions you may take. T
 ![Decisions](https://imgur.com/0QYSGIR.jpg)
 
 
+## Economy
+
+### Item Modifiers
+Trade goods now have item modifiers. Combined with Production Quality in settlements, this means that settlements will have varying quality to their productions. Item modifiers open up new trade possibilities and adds a new layer to the process - supply and demand are not the only factors to consider anymore, but also quality. Modifiers also open up novel ways to use items - food modifiers in your party will have an impact in morale. Your soldiers don't want to eat poor food. Neither will your Feast guests.
+![Modifiers](https://imgur.com/kWiR9Yy.jpg)
+
+### Workshops & Town Production
+Base production in towns for general goods is increased ('Artisans' workshop). Towns now also produce more basic resources such as iron and hardwood, to make sure workshops have their basic inputs.
+
+Workshop speed production now depends on Production Efficiency tracker in the settlement. Notably they now produce goods in many different qualities. The quality of a workshop may be increased with perks, Artisan lifestyle and increasing workshop level (to be implemented).
+
+Prices have been significantly increased - mostly based on workshop type. The labor for a silversmithy is much more valuable than that of linen weavery. This is now reflected in the mod.
+
+- More town productions
+- Workshops produce outputs in varying qualities
+- Different wages for different workshop types, more daily cost
+- Prices increased based on new wages and local prosperity
+- Prices increased if notable has no other workshop and/or Common Area, up to 40% total
+- Prices increased based on amount of owned workshops. Each workshop further increases costs of next ones by 5%
+- Workshops no longer hold in 80% of their profits (vanilla) and instead dump their full profits, **hence expect 5 times the usual profits**
+
+
 ## Educations
 A new system governed by a new skill, Scholarship. Everything done with this system will increase your Scholarship.
 
