@@ -54,8 +54,16 @@ Workshop speed production now depends on Production Efficiency tracker in the se
 
 Prices have been significantly increased - mostly based on workshop type. The labor for a silversmithy is much more valuable than that of linen weavery. This is now reflected in the mod.
 
+Workshops now also pay taxes. Taxes are paid to the settlement owner, and depend mainly on the tax policy.
+
+Workshops can now also be upgraded. Upgrading takes 3 construction days. Each upgrade increases wage costs by 15%, but production quality by 5%. The more quality you have, the higher the likelihood of producing an output with better modifier. Price jumps between modifiers are big, so every quality point is valuable.
+
+![Workshops](https://imgur.com/5QcGwVe.jpg)
+
+- Workshop Upgrades
 - More town productions
 - Workshops produce outputs in varying qualities
+- Workshops pay taxes
 - Different wages for different workshop types, more daily cost
 - Prices increased based on new wages and local prosperity
 - Prices increased if notable has no other workshop and/or Common Area, up to 40% total
@@ -158,6 +166,14 @@ All of these have ingame descriptions and explanations for their results, when a
 3. Notable Support. The overall support of the local gentry. Big impact on influence gain, impacts loyalty.
 4. Cultural Presence. How much of the populace shares culture with you. Huge impact on loyalty.
 5. Manpower. No more infinite recruits. Volunteers are extracted from population pool. No more manpower, no more people to recruit.
+
+##### Minerals
+Every settlement is now capable of exploring minerals. Most, however, are poor in them, and thus exploration is not much worthwhile. Every campaign, minerals are generated randomly for each settlement. Mining villages always reflect their main production & are considered rich in minerals. Other settlements usually have 2 layers of minerals, a main one consisting of a cheap mineral, and a secondary of a more valuable mineral.
+
+Minerals are clay, salt, iron, silver **and the new limestone, marble and gold minerals.**
+A few settlements have a third, tiny mineral layer of gold.
+
+Exploration can be done through Mines building in all types of settlements.
 
 ### Villages
 
