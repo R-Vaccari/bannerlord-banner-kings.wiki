@@ -184,7 +184,7 @@ Villages have at least 1 vacant estate. This estate, while vacant, is part of th
 
 Vacant Estates can also be bought, and serve as an alternative source of income. The only threat to this income is conquest. If the village is conquered by another faction, Estates are not immediatly lost. Instead, they remain as yours, but may be Reclaimed by the enemy owner. To do that, they must first become the village's De Jure owner, what takes at least a full year in most cases. Thus, if the Estate is not reclaimed before the village is conquered back, the property is not lost.
 
-![Estates](https://imgur.com/5l93Mjj)
+![Estates](https://imgur.com/5l93Mjj.jpg)
 - Estates are part of the village.
 - Landowners have their own Estates. These supply the landowners' manpower to full their recruit slots.
 - Estates can be bought, or granted as gifts or granted as part of knighthood.
