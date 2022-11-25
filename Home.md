@@ -1,4 +1,3 @@
-teste]]
 
 # Banner Kings
 The mod is extensive and not too simple. In this wiki I will try to provide an overview of each major feature. They will be short and intuitive. You don't need to know every detail about everything, and it would take loads of work from me to keep descriptions always precise. So, don't worry about it. More details can be found ingame whe they are necessary.
@@ -9,7 +8,7 @@ As the name suggests, decisions are a list of personal decisions you may take. T
 
 ![Decisions](https://imgur.com/0QYSGIR.jpg)
 
-## [[Feasts]]
+## Feasts
 That is right, you can now organize feasts. Feasts take in local notables as guests as well as at least 3 other clans in the realm. All the clan members will attend the feast.
 Feasts may or may not be positive. Guests have high expectations. They will want to be satisfied in these metrics:
 - Food quantity
