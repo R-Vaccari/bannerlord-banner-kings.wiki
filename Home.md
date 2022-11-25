@@ -189,6 +189,8 @@ Vacant Estates can also be bought, and serve as an alternative source of income.
 - Landowners have their own Estates. These supply the landowners' manpower to full their recruit slots.
 - Estates can be bought, or granted as gifts or granted as part of knighthood.
 - Estates are not lost during conquest, but may eventually be reclaimed by the conquerors.
+- Estates have a workforce associated with them, which procudes a percentage of the village's total production.
+- This production is the source of the Estate income, which is then taxed by the village owner.
 
 
 ### Rebalance
