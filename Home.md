@@ -25,7 +25,7 @@ TO BE IMPLEMENTED:
 - Feast specific dialogues / actions
 
 
-## Marriage Overhaul
+# Marriage Overhaul
 Marriage in vanilla makes absolutely no sense. Now it does.
 You can no longer start marriages with anyone else other than the family head. Spouse candidates that don't lead their clans will not start courtship stages. Marriages have to make sense. No, the king won't marry the princess to a broke nobody like yourself. No, the empress won't marry some village idiot like yourself, despite how much (you think) she likes you. The developers put in marriages, but didn't make them look like marriages.
 
@@ -56,11 +56,14 @@ Prices have been significantly increased - mostly based on workshop type. The la
 
 Workshops now also pay taxes. Taxes are paid to the settlement owner, and depend mainly on the tax policy.
 
-Workshops can now also be upgraded. Upgrading takes 3 construction days. Each upgrade increases wage costs by 15%, but production quality by 5%. The more quality you have, the higher the likelihood of producing an output with better modifier. Price jumps between modifiers are big, so every quality point is valuable.
+**Workshops can now also be upgraded.** Upgrading takes 3 construction days. Each upgrade increases wage costs by 15%, but production quality by 5%. The more quality you have, the higher the likelihood of producing an output with better modifier. Price jumps between modifiers are big, so every quality point is valuable.
+
+**Workshops now also have inventories.** Workshops fill their inventories when they have enough profit & town has supply. If the town runs out of supply for their inputs, the workshop starts consuming the inventory, and therefore keeps running instead of stopping and going into a net loss. Inventory starts with the capacity of 20 items and rises by 20 for each upgrade.
 
 ![Workshops](https://imgur.com/5QcGwVe.jpg)
 
 - Workshop Upgrades
+- Workshop inventories
 - More town productions
 - Workshops produce outputs in varying qualities
 - Workshops pay taxes
