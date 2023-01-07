@@ -145,6 +145,15 @@ Clans throughout the continent have figured out they can buy property. Turns out
 
 This gives them new income streams that allow them to field bigger and better armies during war. AI lords are restricted by the same limits as the player. If they try to buy a player Workshop, the player will be notified and may accept it or not.
 
+## Gentry Clans
+Dozens of new clans can now be formed, denominated Gentry clans. These are estate-owning clans of lesser peerage. They represent the lesser lords within a realm. These clans are created with dozens of new clan names added to each culture. Gentry clans spawn as families with husband, wife and often sons. The quanitity of children will depend on the parent's age, as they can be anywhere from young adults to elders.
+
+Gentry clans will often not field parties in the map, because of their limited income. However they can be summoned through the Call Banners decision. It allows calling any of your direct and indirect vassals, and is used by the AI. They'll use their estate's manpower to fill their party and therefore bring more troops into armies.
+
+Additionally, gentry families provide plentiful marriage prospects for lesser to midling lords, options otherwise sorely lacking. Being of low renown and not title holders, marrying into these families is significantly easier than marrying into the vanilla houses.
+
+In the future, gentry children may also be important for a squiring feature. Squires would be young lords from these lesser houses and would serve as a family member for a given amount of time to pick on lordly skills. This would provide the player or other clan leaders with an useful additional hero as well as a way to build positive relationships with other houses.
+
 
 ## Finances Reworked / Fixed Armies
 In addition to properties, AI will now save money during peace time. This serves 2 purposes: increasing their coffers, and allowing fiefs to replenish & train recruits. During war, AI will often be at financial loss, as they will field significantly more troops. Furthermore, because fiefs are given time to train their recruits during peace, at the beginning of wars, most lord parties will be filled with decent troops. Therefore, by giving AI logical finances, the mod also fixes the problem of recruits-only AI armies.
