@@ -2,6 +2,9 @@ The mod offers mod support in 2 manners:
 - Using Banner Kings as a dependency;
 - References for requesting a BK version adapted to your own mod.
 
+# Reference Sheet
+If you are a mod author for some type of overhaul (new cultures, factions, map changes, etc) and would like a customized BK version, use the [Reference Sheet](https://docs.google.com/spreadsheets/d/1UBR6ifhZkI0Hkb2e6xa33O-vd3jI-33fC3nWhhzYaJQ/edit?usp=sharing). It contains information on custom culture and religion adaptations you can have in the mod. However its better to discuss this with me on Discord beforehand, to check if I have the time to do so.
+
 # Banner Kings as a Dependency
 As a dependency, BK offers mod support to a significant part of it's content. Models may be extended and new content, such as Books, Languages and Religions, can be added on top of existing ones in the mod.
 
@@ -118,6 +121,3 @@ Likewise, your mod, with your own `ModXCrimeModel` would extend `BKCrimeModel`. 
 
 ### BannerKings Models
 To be done.
-
-# Reference Sheet
-If you are a mod author for some type of overhaul (new cultures, factions, map changes, etc) and would like a customized BK version, use the [Reference Sheet](https://docs.google.com/spreadsheets/d/1UBR6ifhZkI0Hkb2e6xa33O-vd3jI-33fC3nWhhzYaJQ/edit?usp=sharing). It contains information on custom culture and religion adaptations you can have in the mod. However its better to discuss this with me on Discord beforehand, to check if I have the time to do so.
