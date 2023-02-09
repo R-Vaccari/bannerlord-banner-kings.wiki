@@ -12,10 +12,11 @@ As a dependency, BK offers mod support to a significant part of it's content. Mo
 The mod uses this design a lot. It's useful for saving as little data in save files as possible. It can be used whenever a piece of content has static information, ie - `Books`. Book names, descriptions and languages won't change. Therefore, the mod doesn't need to save this information in your save files. It only saves the book ids of the books you've read. When the game loads, Bannerlord kickstarts a `BookType` instance, but it has nothing other than the id. The mod than initializes the rest, based on this id. It knows that every book with `X` id will have `NameX` and `DescriptionX`.
 
 Content that supports this:
-- BookType: custom books will be spawned dynamically with sellers.
-- Language: custom cultures will automatically pick up on custom languages made for them.
-- Lifestyle: custom lifestyles will aumatically be made available for AI and players. Lifestyles without culture are globally available. Lifestyles with culture will be restricted to Heroes of that culture. Works both for custom and existing cultures.
-- Religion: new religions will automatically be spawned on the world. You'll need to create your own Faith. The methods IsHeroNaturalFaith and IsCultureNaturalFaith will determine how the faith is spread. If you want it to exist concurrently with other religions, employ MBRandom.RandomFloat. Ie, if you want 50% of Sturgian Heroes to be part of it, use:
+- **BookType**: custom books will be spawned dynamically with sellers.
+- **Language**: custom cultures will automatically pick up on custom languages made for them.
+- **Lifestyle**: custom lifestyles will aumatically be made available for AI and players. Lifestyles without culture are globally available. Lifestyles with culture will be restricted to Heroes of that culture. Works both for custom and existing cultures.
+- **BuildingType**: custom buildings will automatically be added to Settlement Management menus. The mod adds sliders to the vanilla menu, making it possible to fit in any amount of building options.
+- **Religion**: new religions will automatically be spawned on the world. You'll need to create your own Faith. The methods IsHeroNaturalFaith and IsCultureNaturalFaith will determine how the faith is spread. If you want it to exist concurrently with other religions, employ MBRandom.RandomFloat. Ie, if you want 50% of Sturgian Heroes to be part of it, use:
 ```
         public override bool IsCultureNaturalFaith(CultureObject culture)
         {
