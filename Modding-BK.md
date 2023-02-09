@@ -16,7 +16,7 @@ Content that supports this:
 - **Language**: custom cultures will automatically pick up on custom languages made for them.
 - **Lifestyle**: custom lifestyles will aumatically be made available for AI and players. Lifestyles without culture are globally available. Lifestyles with culture will be restricted to Heroes of that culture. Works both for custom and existing cultures.
 - **BuildingType**: custom buildings will automatically be added to Settlement Management menus. The mod adds sliders to the vanilla menu, making it possible to fit in any amount of building options.
-- **Religion**: new religions will automatically be spawned on the world. You'll need to create your own Faith. The methods IsHeroNaturalFaith and IsCultureNaturalFaith will determine how the faith is spread. If you want it to exist concurrently with other religions, employ MBRandom.RandomFloat. Ie, if you want 50% of Sturgian Heroes to be part of it, use:
+- **Religion**: new religions will automatically be spawned on the world. You'll need to create your own Faith. The methods IsHeroNaturalFaith and IsCultureNaturalFaith will determine how the faith is spread. If you want it to exist concurrently with other religions, employ `MBRandom.RandomFloat`. Ie, if you want 50% of Sturgian Heroes to be part of it, use:
 ```
         public override bool IsCultureNaturalFaith(CultureObject culture)
         {
@@ -63,7 +63,7 @@ public override void Initialize()
  public class MyCustomInitializer: DefaultTypeInitializer<MyCustomInitializer, BookType>
     {
         public BookType Book1{ get; private set; } = new BookType("book1");
-        public BookType Book2 { get; private set; }
+        public BookType Book2 { get; private set; } = new BookType("book2");
 
         public override IEnumerable<BookType> All
         {
@@ -90,7 +90,7 @@ public override void Initialize()
             }
         }
 ```
-4. Finally, use BannerKingsConfig to register your initializers. I recommend doing this in the `OnGameStart` of your `MBSubModuleBase` class. This will ensure everything is initialized in the adequate order and time.
+4. Finally, use `BannerKingsConfig` to register your initializers. I recommend doing this in the `OnGameStart` of your `MBSubModuleBase` class. This will ensure everything is initialized in the adequate order and time.
 ```
 BannerKingsConfig.Instance.AddInitializer(MyCustomInitializer.Instance);
 ```
