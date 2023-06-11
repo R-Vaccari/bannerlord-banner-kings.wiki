@@ -64,6 +64,8 @@ AI parties will always have auto buying enabled. They are susceptible to supplie
 
 '1' here means 1 item of said category a day. If your requirements list, for example, '0.03' arrows, that would mean a buildup of 0.03 items per day, equals 1 item every 33.3 days.
 
+Most supply requirements are nullified when staying in a town. Assume your soldiers will procure their own food, alcohol and lodgings requirements.
+
 ## Project Materials
 A concept similar to Party Supplies, but applied to fief projects. Town and castle projects will now require building materials. The amount of materials is dynamically evaluated based on their building points requirements (thus, cross mod compatible). The types of materials are based on the building level and type. Most buildings start with wood and clay at level 1, add iron and more wood at level 2, and finally add limestone at level 3. More advanced buildings, such as Forums, already start at limestone, and at level 3, require mostly marble, the rarest and most expensive building material.
 
