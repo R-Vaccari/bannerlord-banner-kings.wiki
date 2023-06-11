@@ -1,6 +1,77 @@
 The mod is extensive and not too simple. In this wiki I will try to provide an overview of each major feature. They will be short and intuitive. You don't need to know every detail about everything, and it would take loads of work from me to keep descriptions always precise. So, don't worry about it. More details can be found ingame whe they are necessary.
 
 
+# Economy
+
+## Settlements
+Settlements are much more profitable than vanilla, in general. But it's not that simple. Villages usually produce more things and in bigger quantity, but most production types are limited by acreage. Towns and castles now have a baseline revenue from taxes over the population, but the population also has consumption needs that affect prosperity. Overall settlement economy is quite more complicated than vanilla "++prosperity -> ++gold -> --food". For more details, scroll down to the **Settlements** section where each area is addressed in more detail.
+
+## Caravans, Traders, Bandits
+By default, the map is a much more dangerous place in BK than in vanilla. New high-end bandit parties such as Rogue Knights, as well as generic Caravan Robbers (the mounted bandits from the caravan guarding quest) replace many a looter party across the map. By default, the mod also allows twice the bandit parties to be spawned in relation to vanilla (MCM configurable). This means double the bandits, and many bandits much stronger than before. Naturally, this means that travel for trading is quite more dangerous.
+
+Likewise, more trade happens to compensate. **Traders** will spawn between towns of the same realm. These are small civillian traders that buy what is cheap in Town X and sell it higher at town Y. These represent folks making their living by trading. They disappear as soon as reaching their destination, as opposed to permanent caravans. They help stabilize prices of products within the same realm and price disparities between close towns. For example, it was common for a town with fur villages to have much cheaper fur than the other, closest town. As fur is a good of low supply, prices tend to go up, and caravans do not meet the trading demand. Thus, traders will spawn and make these short trips, taking advantage of prices and stabilizing them in the long run.
+
+More caravans also roam the map. This is mostly due to the fact AI clans will now create their own caravans. To learn more, scroll down to the **Clans** section. But given the perilous nature of more and stronger bandits roaming the map, it is expected that caravans will die and need to be reformed more often.
+
+Another change to caravans is the optional **Realistic Caravan Income** MCM configuration. This means that caravans will only deposit their revenues when entering a fief owned by the caravan owner or currently visited by them. This often means they'll hold and accumualte their income for days or weeks until meeting their owner / a fief owned by their lord. Combined with the bandit changes, this means caravans can be destroyed alongside weeks of revenues, making them both more risky and realistic.
+
+- More, stronger bandits
+- Local trading by civillians, more stable prices
+- More caravans
+- Realistic caravan income = realistic revenue loss risks
+
+## Item Modifiers
+Trade goods now have item modifiers. Combined with Production Quality in settlements, this means that settlements will have varying quality to their productions. Item modifiers open up new trade possibilities and adds a new layer to the process - supply and demand are not the only factors to consider anymore, but also quality. Modifiers also open up novel ways to use items - food modifiers in your party will have an impact in morale. Your soldiers don't want to eat poor food. Neither will your Feast guests.
+
+![Modifiers](https://imgur.com/kWiR9Yy.jpg)
+
+## Workshops & Town Production
+Base production in towns for general goods is increased ('Artisans' workshop). Towns now also produce more basic resources such as iron and hardwood, to make sure workshops have their basic inputs.
+
+Workshop speed production now depends on Production Efficiency tracker in the settlement. Notably they now produce goods in many different qualities. The quality of a workshop may be increased with perks, Artisan lifestyle and increasing workshop level (to be implemented).
+
+Prices have been significantly increased - mostly based on workshop type. The labor for a silversmithy is much more valuable than that of linen weavery. This is now reflected in the mod.
+
+Workshops now also pay taxes. Taxes are paid to the settlement owner, and depend mainly on the tax policy.
+
+**Workshops can now also be upgraded.** Upgrading takes 3 construction days. Each upgrade increases wage costs by 15%, but production quality by 5%. The more quality you have, the higher the likelihood of producing an output with better modifier. Price jumps between modifiers are big, so every quality point is valuable.
+
+**Workshops now also have inventories.** Workshops fill their inventories when they have enough profit & town has supply. If the town runs out of supply for their inputs, the workshop starts consuming the inventory, and therefore keeps running instead of stopping and going into a net loss. Inventory starts with the capacity of 20 items and rises by 20 for each upgrade.
+
+![Workshops](https://imgur.com/5QcGwVe.jpg)
+
+- Workshop Upgrades
+- Workshop inventories
+- More town productions
+- Workshops produce outputs in varying qualities
+- Workshops pay taxes
+- Different wages for different workshop types, more daily cost
+- Prices increased based on new wages and local prosperity
+- Prices increased if notable has no other workshop and/or Common Area, up to 40% total
+- Prices increased based on amount of owned workshops. Each workshop further increases costs of next ones by 5%
+- Buying or converting a workshop to a production that competes with existing workshops will yield relations loss with the owners of these workshops
+
+# Game Rebalance
+Some of the changes brought by the mod dramatically change balance aspects of the game. These changes are often features by themselves or part of other feature groups. However I prefer to group them here as they by themselves each bring large gameplay impact.
+
+## Party Supplies
+Party supplies represent the realistic needs of a war party to regularly consume a variety of different supplies in order to maintain fighting shape. Supplies such as firewood and textiles for building tents and campfires would have a large impact over the morale of soldiers. A soldier that eats well, sleeps dry and warm is much more motivated than otherwise. Weapons, shields and ammunition would also be a major concern for military retinues.
+
+As such, different categories of supplies are required by noble parties in the mod. Military equipment is used to maintain party size limit, firewood and tools are used to maintain siege camp and engines building speed, and various different supplies are used for morale, such as alcohol. The rate of daily consumption of each item can be checked in the party wage tooltip, in the bottom right. Alternatively, you can also talk you your quartermaster for a detailed rundown. Quartermasters can also be used to buy these supplies automatically. Simply stay over in a town and they'll buy whatever is needed (and you can pay for) at the time of wage payment, about midday. You can activate or deactivate this behavior through dialogue.
+
+AI parties will always have auto buying enabled. They are susceptible to supplies in the exact same manner as the player.
+![Supplies](https://imgur.com/WL8Hci5.jpg)
+
+'1' here means 1 item of said category a day. If your requirements list, for example, '0.03' arrows, that would mean a buildup of 0.03 items per day, equals 1 item every 33.3 days.
+
+## Project Materials
+A concept similar to Party Supplies, but applied to fief projects. Town and castle projects will now require building materials. The amount of materials is dynamically evaluated based on their building points requirements (thus, cross mod compatible). The types of materials are based on the building level and type. Most buildings start with wood and clay at level 1, add iron and more wood at level 2, and finally add limestone at level 3. More advanced buildings, such as Forums, already start at limestone, and at level 3, require mostly marble, the rarest and most expensive building material.
+
+Projects do not advance without the materials. At project completion, materials are destroyed. Appointing a governor will make sure they buy the materials automatically from the market, securing them in the fief's stash. Material demand and supply is visible in the vanilla 'Manage Town' tab, where projects are handled. Whenever a material is required, its local price increases. This helps with supply by making it more profitable for caravans to bring these materials over and sell them.
+
+Limestone and marble are the biggest limiting factor in building materials. They are both added by BK. These minerals are produced in villages, but also in towns and castles through the Mines building. Securing minerals for projects may take years, which is realistic. Supplying stone for medieval projects as expensive and laborsome project that often meant importing them from long distances. Notable medieval cathedrals have taken decades to build. For more details about minerals, scroll down to the **Minerals** sub-section under **Settlements** section.
+
+
 # Decisions
 As the name suggests, decisions are a list of personal decisions you may take. They range from only impacting your family, such as assuming a different culture, to world-changing decisions, such as **Reforming the Imperium Calradium**. Each decision has it's own set of requirements and repercussions, all explained in their tooltips.
 
@@ -38,41 +109,6 @@ Key points:
 - Marrying now costs influence. The more important a clan is, the more valuable are their marriages, and the more demand there is for them. Thus, it costs political influence.
 - Marriage contract options. Celebrate with a feast, inver the final clan (and get paid the dowry, instead of paying it).
 - Arranged marriage option lets the player skip courtship phase completely, for a significant increase in Dowry cost.
-
-
-# Economy
-
-## Item Modifiers
-Trade goods now have item modifiers. Combined with Production Quality in settlements, this means that settlements will have varying quality to their productions. Item modifiers open up new trade possibilities and adds a new layer to the process - supply and demand are not the only factors to consider anymore, but also quality. Modifiers also open up novel ways to use items - food modifiers in your party will have an impact in morale. Your soldiers don't want to eat poor food. Neither will your Feast guests.
-
-![Modifiers](https://imgur.com/kWiR9Yy.jpg)
-
-## Workshops & Town Production
-Base production in towns for general goods is increased ('Artisans' workshop). Towns now also produce more basic resources such as iron and hardwood, to make sure workshops have their basic inputs.
-
-Workshop speed production now depends on Production Efficiency tracker in the settlement. Notably they now produce goods in many different qualities. The quality of a workshop may be increased with perks, Artisan lifestyle and increasing workshop level (to be implemented).
-
-Prices have been significantly increased - mostly based on workshop type. The labor for a silversmithy is much more valuable than that of linen weavery. This is now reflected in the mod.
-
-Workshops now also pay taxes. Taxes are paid to the settlement owner, and depend mainly on the tax policy.
-
-**Workshops can now also be upgraded.** Upgrading takes 3 construction days. Each upgrade increases wage costs by 15%, but production quality by 5%. The more quality you have, the higher the likelihood of producing an output with better modifier. Price jumps between modifiers are big, so every quality point is valuable.
-
-**Workshops now also have inventories.** Workshops fill their inventories when they have enough profit & town has supply. If the town runs out of supply for their inputs, the workshop starts consuming the inventory, and therefore keeps running instead of stopping and going into a net loss. Inventory starts with the capacity of 20 items and rises by 20 for each upgrade.
-
-![Workshops](https://imgur.com/5QcGwVe.jpg)
-
-- Workshop Upgrades
-- Workshop inventories
-- More town productions
-- Workshops produce outputs in varying qualities
-- Workshops pay taxes
-- Different wages for different workshop types, more daily cost
-- Prices increased based on new wages and local prosperity
-- Prices increased if notable has no other workshop and/or Common Area, up to 40% total
-- Prices increased based on amount of owned workshops. Each workshop further increases costs of next ones by 5%
-- Workshops no longer hold in 80% of their profits (vanilla) and instead dump their full profits, **hence expect 5 times the usual profits**
-
 
 # Educations
 A new system governed by a new skill, Scholarship. Everything done with this system will increase your Scholarship.
