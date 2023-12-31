@@ -9,7 +9,7 @@ I ask that you consider supporting the mod. The support I get makes modding so m
 ## Features
 
 ### Diplomacy
-Banner Kings now hosts a complete diplomatic system. Before you ask: **no, it does NOT accept conflicts from other diplomacy mods**. The system will continue to be expanded with the mod, but most of its core principles are in place. These are:
+Banner Kings now hosts a complete diplomatic system. Before you ask: **no, it does NOT accept conflicts from other diplomacy mods**. The system will continue to be expanded with the mod, but most of its core principles are in place. **It's important to note that the AI makes use of all these features and is impacted by them in the exact same way as the player.** These are:
 
 #### Casus Belli, War Support Overhaul
 Casus belli are now a concept within the game. There are several types of them, many based on the kingdom's government system, as well as cultures. For example, Battania can go on a Great Raid, while Empire contestors can use Imperial Reconquest on one another. **Casus Belli are now the core of war support.** This means that kingdoms need a reason to attack one another, rather than attack each other randomly.
@@ -28,6 +28,18 @@ In order to represent these changes and many of the new concepts, UI extensions 
 
 #### Alliances
 Alliances can now be negotiated between kingdoms. In BKCE, AI kingdoms start with certain alliances. These alliances will be expanded to be marriage-bound as well. Currently the way to set an alliance is using the vanilla Diplomacy tab. Allied kingdoms help each other **defensively**. Alliances are also **unilateral**, meaning only 1 alliance can be held at a time, until marriage-bound alliances are introduced. Even though, negotiated, marriage-less alliances will still be limited to 1. Because they are defensive, this means your ally will not help you on your conquest wars.
+
+#### Truces
+As their name suggests, truces establish that 2 kingdoms shall not wage war against one another. While they are not allies, they are sworn to not attack each other either. A normal truce lasts 3 years, other options may be added in the future.   
+
+A truce is easier and cheaper to negotiate than an alliance, and lets you not have to worry about an potential enemy for a while.   
+
+#### Trade Pacts
+Trade pacts establish an amicable relationship between kingdoms. While it does not impede wars like Truces, and certainly does not have the effects of an Alliance, trade pacts make 2 kingdoms less likely to attack one another. Their main purpose, however, is to stimulate trade and flow of caravans between both realms.    
+
+Trade pacts remove the entry fee for caravans at settlements, making the other realm a more interesting trade target. **This does not mean you or the lords will make more money, quite the opposite.** Because caravan entry fees are paid to the fief lords, this means less revenue for the involved lords. However, the increased trade flow stimulates prosperity by increasing the amount of goods necessary to satisfy population consumptions. Also, by virtue of trading with one another, other realms, potentially enemies, are not benefiting from this trade.   
+
+Therefore, trade pacts act as a soft truce and stimulus for long term prosperity. **They do not increase lord revenue by generating money or any kind of gimmick.**   
 
 #### War Fatigue, Kingdom Fatigue
 Both the overall kingdom and its specific wars now have a fatigue tracker. A kingdom accumulates fatigue every day it is at war, regardless of what is happening - that is **Kingdom Fatigue**. In addition, for every war a kingdom is, it may accumulate **War Fatigue** associated with the progress of that war. For example, the more troops are lost, the more fatigue is accumulated over that war. This is correlated with the kingdom's total manpower, so the casualties need to scale with kingdom size, essentially.   
