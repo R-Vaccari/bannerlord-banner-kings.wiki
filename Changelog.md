@@ -23,6 +23,9 @@ On top of that, War Support itself has been completely overhauled. The vanilla c
   - Broke lords do not support wars;   
   - Every casus belli is associated with a set of traits. A brutal lord will support more a raiding justification than a merciful one.   
 
+In order to represent these changes and many of the new concepts, UI extensions were made to make these factors clear. As a result, you as player can finally understand why a kingdom wants to go to war or not, something I myself could not explain as a developer (due to unnecessary complexity), and players struggled to understand as they became frustrated with the broken logic of their game.
+![Imgur](https://i.imgur.com/RrYYkfZ.jpg)
+
 #### Alliances
 Alliances can now be negotiated between kingdoms. In BKCE, AI kingdoms start with certain alliances. These alliances will be expanded to be marriage-bound as well. Currently the way to set an alliance is using the vanilla Diplomacy tab. Allied kingdoms help each other **defensively**. Alliances are also **unilateral**, meaning only 1 alliance can be held at a time, until marriage-bound alliances are introduced. Even though, negotiated, marriage-less alliances will still be limited to 1. Because they are defensive, this means your ally will not help you on your conquest wars.
 
