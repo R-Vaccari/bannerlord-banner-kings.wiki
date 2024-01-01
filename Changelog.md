@@ -53,8 +53,9 @@ Several changes were made to the economy, but most importantly was the addition 
 - Castles consume things just like towns;   
 - Castle trading is less profitable than town trading;   
 - New trade items (added as productions through BKCE) such as Spices (cut content);   
-- Trading is harder and less exploitable due to less demand for items;   
-- Adjusted the prices of livestock which were overly inflated
+- Trading is harder and less exploitable due to less demand for items (deflation);   
+- Adjusted the prices of livestock, which have embedded costs of their hide and meat yields (deflation);
+- Reduced the recruitment and wage costs of units (deflation). MCM configurable.
 
 
 ### Game Balance
@@ -70,8 +71,13 @@ A new skill level model as added. It can be turned off at MCM. This new model ma
 
 ![Imgur](https://imgur.com/hclYMPt.jpg)
 
-### Clan
-- Lord parties now have much more space, specially the clan leader's party;
+### Military Balance, AI
+A few significant changes were made to armies / clans as well, that should help wars being healthy quite a bit.
+- AI parties will join armies on their own volition, based on their traits. This means bigger armies with less influence cost;
+- Reduced the influence cost to call parties to an army, which greatly helps AI using the system;
+- Cohesion loss was dramatically reduced. Since parties are slower, cohesion now mirrors that by allowing armies to last longer. MCM configurable;
+- Lord parties now have much more space, specially the clan leader's party. MCM configurable;
+- Reworked fief volunteers replenishment. Recruits replenish faster allowing bigger armies. Replenishment is now significantly impacted by stability, so a war-torn realm will have that reflected in its capacity to gather soldiers;
 - Influence cap now has a harsher impact on influence gain, becoming more relevant.
 
 
