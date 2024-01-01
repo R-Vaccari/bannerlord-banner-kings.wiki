@@ -45,4 +45,33 @@ Therefore, trade pacts act as a soft truce and stimulus for long term prosperity
 Both the overall kingdom and its specific wars now have a fatigue tracker. A kingdom accumulates fatigue every day it is at war, regardless of what is happening - that is **Kingdom Fatigue**. In addition, for every war a kingdom is, it may accumulate **War Fatigue** associated with the progress of that war. For example, the more troops are lost, the more fatigue is accumulated over that war. This is correlated with the kingdom's total manpower, so the casualties need to scale with kingdom size, essentially.   
 Fatigue represents how that endeavour is perceived by the common opinion. If a war is being badly lost, then it is more quickly seen as a lost cause, and fatigue stimulates declaring peace rather than continuing it. Kingdom fatigue instead applies to the whole kingdom, and on top of helping support to stop current wars, it also stimulates not starting new wars.
 
+### Economy
+Several changes were made to the economy, but most importantly was the addition of Castles to the overall economy.
+- Castles are now visited by caravans for trading;   
+- The player can now trade at castles;   
+- Castles now have workshops and produce things;   
+- Castles consume things just like towns;   
+- Castle trading is less profitable than town trading;   
+- New trade items (added as productions through BKCE) such as Spices (cut content);   
+- Trading is harder and less exploitable due to less demand for items;   
+- Adjusted the prices of livestock which were overly inflated
+
+
+### Game Balance
+A host of new balance changes should make the game more interesting.
+
+#### Relations
+One of the changes brought to relationships is the implementation of "true opinions": **a person's opinion now does not reflect their clan leader's opinion, and is instead completely personal**. This was quite requested and now a part of the mod. In additions, new triggers for relationship changes were added and will continue to be added, such that relation is a more relevant part of the game,** and specially make it such you lose relationship more**. Vanilla design is all about gaining: you gain renown, gain influence, gain skill, gain relationship, hardly ever losing these, and even if you, its not that much.
+- When losing a battle, army members lose relation with their army leader;
+- When conquering a fief, notables lose/gain relation with their conqueror based on their faith and culture. If they had a ruler that matched them, it means you are an invader and therefore you lose relation. The opposite applies: conquering a fief of your culture and faith from an outsider yields positive relation.    
+
+#### Experience
+A new skill level model as added. It can be turned off at MCM. This new model makes leveling less exponential and more gradual instead: **first levels are harder than vanilla, but the later levels are easier**. It always struck me as not right that you gain levels by swinging a sword once at the beginning, but later you require a mind-numbingly high about of experience to gain a single level. The new skill model remedies that. **It is a known issue that the Skills UI does not reflect that and will show experience bars such as 2000xp / 40xp.**   
+
+![Imgur](https://imgur.com/hclYMPt.jpg)
+
+### Clan
+- Lord parties now have much more space, specially the clan leader's party;
+- Influence cap now has a harsher impact on influence gain, becoming more relevant.
+
 
