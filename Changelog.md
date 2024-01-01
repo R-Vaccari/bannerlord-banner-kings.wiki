@@ -71,13 +71,30 @@ A new skill level model as added. It can be turned off at MCM. This new model ma
 
 ![Imgur](https://imgur.com/hclYMPt.jpg)
 
-### Military Balance, AI
+#### Military Balance, AI    
 A few significant changes were made to armies / clans as well, that should help wars being healthy quite a bit.
 - AI parties will join armies on their own volition, based on their traits. This means bigger armies with less influence cost;
 - Reduced the influence cost to call parties to an army, which greatly helps AI using the system;
 - Cohesion loss was dramatically reduced. Since parties are slower, cohesion now mirrors that by allowing armies to last longer. MCM configurable;
 - Lord parties now have much more space, specially the clan leader's party. MCM configurable;
 - Reworked fief volunteers replenishment. Recruits replenish faster allowing bigger armies. Replenishment is now significantly impacted by stability, so a war-torn realm will have that reflected in its capacity to gather soldiers;
-- Influence cap now has a harsher impact on influence gain, becoming more relevant.
+- Influence cap now has a harsher impact on influence gain, becoming more relevant.    
+
+### Eras, Innovations
+The innovations system was completely reworked. Rather than an almost hidden, small system (tucked away in the culture part of encyclopedia additions), Innovations now are a major factor to how cultures play out, specially thanks to their agricultural developments, which allow fiefs to host more population, the very core of the economy and military within the mod. On top of that, **the system now allows troops to have technological improvement over time**, reflecting the changes over the decades. For each Era, troops can take a new set of equipments.   
+
+On top of that, players may now directly interact with innovations by doing **Research**. Research allows you to develop an innovation faster, while you yourself develop your scholarship and another skill, based on what type of innovations you are researching. For example, researching new types of buildings progresses your engineering.    
+Here are the changes in sum:   
+- Many innovations were addded;
+- Increased relevance of innovations;
+- Innovations are now separated into Eras. 3 Eras exist by default;
+- Troops may change equipment on each Era;
+- It is now possible to research innovations and develop you skills while doing it.
+
+![Imgur](https://i.imgur.com/r1CDzYG.jpg)   
+**BK does not alter the troops to use the system, as it is not a troops mod**. The system is modable and may be used by other mods that depend on Banner Kings. Banner Kings: Cultures Expanded does exactly that, and provides troop upgrades using BK's setup.   
+
+### Modding Support   
+A large amount of existing and new parts of the mod were changed to be modable. For developers, that is mostly made through the use of the DefaultTypeInitializer class. A good example of modding BK is BKCE: all its BK content (religions, languages, troop spawns, etc) are made using good code practices through inheritance and singletons and can be easily used by a C# developer, allowing for a plug-in modding experience such that you only need to worry about your content, and not how the game will handle it.
 
 
