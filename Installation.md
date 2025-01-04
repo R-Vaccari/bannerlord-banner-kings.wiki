@@ -4,7 +4,7 @@
 **NOT WHAT YOU THINK IS BEST.**    
 **THE EXACT NUMBERS LISTED BELOW.**   
 
-- BannerLord: 1.2.8   
+- BannerLord: 1.2.11   
 - [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006): 2.3.3.207   
 - [Butterlib](https://www.nexusmods.com/mountandblade2bannerlord/mods/2018): 2.9.10   
 - [UIExtenderEx](https://www.nexusmods.com/mountandblade2bannerlord/mods/2102): 2.12.0   
