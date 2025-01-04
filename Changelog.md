@@ -1,3 +1,144 @@
+# 1.4
+
+## Mod Future
+2024 turned out to be busier than I expected. It was not viable to push a satisfying public update due to so many things being ongoing but not done. Now, BK is highly stable, and BKCE is mostly finished. For 2025, I aim towards working at one feature at a time (not multiple), and releasing these as they come. As usual, contributors will test smaller updates, which I make weekly if possible.  
+   
+In short, the mod will continue to be developed, and I plan on making updates oriented towards delivering a specific feature, which will be chosen with the help of contributors. If you'd like access to more frequent and smaller updates, as well as a say in what direction the mod takes, please consider joinning my [Patreon](https://www.patreon.com/BasilevsModding) or sending a donation via [Buy me a Coffee](https://www.buymeacoffee.com/basilevsmodding) if you wish to support the mod and become a tester.
+
+## Banner Kings
+I tried here to be as accurate as possible, but sometimes its hard to gauge what is relevant to public version, and what changes were made that are only relevant to test versions. In any case, there is quite a pack of good updates, and I'll summarize them here briefly:
+- Overall   
+Significant performance boost. Fixed many nagging and common bugs. Gameplay is smooth and very stable (without other mods), allowing for **long, crashless campaigns**.   
+
+- Economy    
+'Caravan trains' entirely fixed. Quite more balanced and stable. Trading is hard but rewarding. Improvements still need to be done, but money is definitely a worry before you have a fief, which is certainly how it should be.   
+
+- Diplomacy   
+Full on **civil wars** are in! Many fixes to groups, groups are more relevant. The new Relations Target feature now makes relations much more trait-based. You no longer build up relations to 100 and have them stay there. Relations move towards a logical target based on the compatibility and context between 2 people (more close to Crusader Kings relations). Relations and Legitimacy are extremely important in keeping rebels from gathering against you. 
+
+- Religions   
+**Religious warfare can now be declared**. Religions allow different marriage types, **including polygamous marriages**. Of course, this requires a mod that depends on BK that adds content. Any modder can make this to their own mod. For the best lore-accurate content, we have Banner Kings: Cultures Expanded mod.   
+
+- Rebellions   
+Local rebellions (from Loyalty) now much improved. **Castle fiefs can now rebel**! Rebels form their own kingdoms, take cultural names and banners. No more cringe "Clan of X person" hanging around as a kingdomless, independent clan. Castles have more relevance.   
+
+- Mercenary gameplay   
+Whole new contracts with binding terms that yield rewards but also consequences. No more going around and doing whatever you want, serving a new king every week. **Contracts have due dates**, not respecting them is very negative. **Kingdoms can ditch mercs** or refuse to extend their contracts. **Likewise, mercs can refuse to be let go, including declare war and join an enemy** of their current contractors!  
+
+### Economy
+- Fief economy adjustments, more starting money and less over time
+- Fix caravan trains / Significant rebalances to trade power in order to prevent trade abnormalities
+- Several optional economy mechanics including rotting food and town patrols
+- Reduced caravans globally, for performance and trade purposes
+- Faster BK custom parties
+- Boosted gold supply at castles and towns
+- Added MCM option to reduce prices of food and trade goods, for experimenting. Will change the economy A LOT!
+
+### Religions & Marriage
+- Religious wars can now be declared
+- Added polygamous and companion marriages
+- Marriage doctrines for religions
+- Warfare doctrines for religions allowing new religious war justifications
+- Added religion leaders
+- Various updates to religion faith leaders, fervor calculation, UI
+- At campaign start, preachers immediatly spawn and faith leaders are automatically set when possible
+- Marriage logic and UI updates
+- Faith types such as Dualism, Polytheism with different modifiers
+
+### Mercenary
+* Mercenaries, AI & player, now have service contracts. Entering service may yield a down payment / earnest money. Contracts last 1 year and must be fulfilled in order to yield full benefits.
+  * Kingdoms can now fire mercs. Player is notified when fired
+  * Merc clans have criteria to join kingdoms: relations, culture, faith
+  * AI has careers, dont request privileges yet
+  * AI considers due date as major factor factor to leave/fire: unlikely to do either
+  * Updated logic with other factors such as reputation or enemies count (from kingdoms perspective)
+  * Earnest money depends on reputation
+  * Players can choose to extend contract as mercenary if kingdom is willing, or extend hired mercs as a ruler
+  * Breaking contract date yields significant relation downsides and reputation (if mercs choose to leave). Onuses scale with days remaining to serve. Therefore breaking contracts both reduces your next earnest money by virtue of reputation damage, and burns your bridges on being hired again.
+
+- Mercenaries can now create armies with their own company's parties
+- Mercenary influence reward for army participation is reduced by 50% in a mercenary-led army. This intends to not let mercenaries drain their pay (influence) by making an army, but also not exploiting it.
+- Mercenaries now cannot be recruited to armies other than by their leader and ruler of the contractor kingdom
+- Mercenaries can now refuse to be let go if their contract is not ended. Additionally, they can chose to instantly join a current enemy of their contractor (player has UI to choose).
+- AI Merc parties do not dismiss during peace
+- Mercenary firing now pays remaining influence variable according to their generosity (100% to 0%)
+- Merc companies gather more troops during peace
+- Merc clans convert troops to their own
+
+### Rebellions
+- Rebel clans change to cultural name and create a kingdom once deemed successful on their rebellion
+- Castles are now be able to rebel
+
+### Diplomacy & Relations
+- AI forms large rebellions with claimants!
+- Added Relations Target feature
+- Added Secession radical groups 
+- Overhauled AI granting titles. Now can and should favour granting settlements they do not legally hold and recent conquests
+- Decreased likelihood of radical groups gathering
+- Added settings to adjust relationship xp gains, prevent Relations Target triggering xp dumps
+- Player is asked to join radical groups
+- Player & AI can now dissolve trade pacts
+- Adjusted who creates and joins political factions
+- Radical groups should now dissolve when conditions for demand are met by other means
+- Increased relation to ruler as factor for radical groups
+- Added MCM setting to set base reluctance for radical groups gathering
+- Improved war declaration logic
+- Adjusted AI army targeting logic
+- Updated kingdom diplomacies to take defensive stances against stronger enemies
+- Added a negative modifier to foreign lords in successions
+
+### Fixes
+- Fixed legitimacy broken factor
+- Fixed parties holding in front of towns
+- Fixed bandit heroes stuck
+- Fixed diplomacy "defensive stance" logic preventing wars as well as other corrections
+- Fixed not all divinities showing up in blessing options
+- Fixed village quest prisoner costs
+- Fixed a crash associated to fief owner vote
+- Fixed inconsistencies in groups due to saving/loading
+- Fixed troops not matching the culture era
+- Fixed a crash associated to bandit heroes
+- Fixed a crash associated with wars and successions
+- Fixed empty kingdoms still listed as active
+- Fixed prisoners may not yield ransom
+- Fixed a possible case of 0 damage in simulated battles
+- Fixed some abnormal morale dip cases from supplies
+- Correction for title contract aspects
+- Fixed rites time restraints
+- Various fixes to kingdom groups, refactoring for less human errors for coding in next groups
+- Fixed mercenary professional troop skills
+- Fixed castle caravans spawning at random towns
+- Fixed foreign lords not changing to new faction on rulership election
+- Fixed a case for buildings incorrectly being destroyed on game loading
+
+### Misc
+- Significant performance improvement
+- Population and Innovation MCM settings
+- Decision to merge armies together
+- When full of food, towns will now spawn locally produced foodstuffs and livestock into the market
+- Added settings to configure sizes of parties when spawning
+- Adjusted AI party max wages to reflect the troop wages setting
+- Option to send family to feasts or not
+- Parties can restock on food while going to feasts
+- Player party buys supplies on entering fiefs, parties now buy supplies from castles
+- Caravans now transfer between clan successors / eliminate with clan
+
+## Banner Kings: Cultures Expanded
+- Expansions to southern side of map
+- Added several new local bandit types across the map
+- Added whole new loading screens
+- A couple new cultures & religions
+- 1 culture must be unlocked by decision, not playable from start
+- Added various cultural missions
+- Added several new Mercenary clans, covering all cultures except Lokti. Added cut content clans
+- Added tons of unique culture traits to all cultures
+- Adjusted various culture details like culture of militia, rebel lords and troops, etc.
+- Various troop tree additions & refactors
+- Transition to EOE Flavour Pack for Wilunding cultures: Rhodok, Swadisch, Osrickin. Lords included
+- Updated various relationships between faiths (tolerated, hated)
+- Corrected darusosian cults
+
+
 # 1.3
 We are elated to announce both Banner Kings 1.3 and its first version of its sister mod, [Banner Kings: Cultures Expanded](https://www.nexusmods.com/mountandblade2bannerlord/mods/6268/)! BKCE was a huge effort, which is still ongoing, but we firmly believe it pays off. BKCE proposes to be the best version of extended vanilla Bannerlord: an expansion in all aspects of game content (such as troops, factions), packed full with cultural flavoring and more than a dozen religions to bring life to the game world. All lore-based. Not lore-inspired, lore-based! And that's on top of a bunch of important and new things in Banner Kings itself.
 
