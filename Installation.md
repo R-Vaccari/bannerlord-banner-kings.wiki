@@ -5,10 +5,10 @@
 **THE EXACT NUMBERS LISTED BELOW.**   
 
 - BannerLord: 1.2.8   
-- [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006): 2.3.0.174   
-- [Butterlib](https://www.nexusmods.com/mountandblade2bannerlord/mods/2018): v2.8.15   
-- [UIExtenderEx](https://www.nexusmods.com/mountandblade2bannerlord/mods/2102): v2.8.0   
-- [MCM](https://www.nexusmods.com/mountandblade2bannerlord/mods/612): v5.9.1  
+- [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006): 2.3.3.207   
+- [Butterlib](https://www.nexusmods.com/mountandblade2bannerlord/mods/2018): 2.9.10   
+- [UIExtenderEx](https://www.nexusmods.com/mountandblade2bannerlord/mods/2102): 2.12.0   
+- [MCM](https://www.nexusmods.com/mountandblade2bannerlord/mods/612): 5.10.1  
 
 **USING A DIFFERENT VERSION MEANS YOUR ISSUE IS NOT VALID.**   
 
